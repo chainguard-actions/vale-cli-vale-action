@@ -16,6 +16,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.1.0 | [`v2.1.0`](https://github.com/chainguard-actions/vale-cli-vale-action/tree/v2.1.0) | [`38bf078`](https://github.com/vale-cli/vale-action/commit/38bf078c328061f59879b347ca344a718a736018) | — |
 | v3 | [`v3`](https://github.com/chainguard-actions/vale-cli-vale-action/tree/v3) | [`518a913`](https://github.com/vale-cli/vale-action/commit/518a9136acc6e6668ce7c00d367051e0941e87ff) | — |
 | v3.0.0 | [`v3.0.0`](https://github.com/chainguard-actions/vale-cli-vale-action/tree/v3.0.0) | [`518a913`](https://github.com/vale-cli/vale-action/commit/518a9136acc6e6668ce7c00d367051e0941e87ff) | [`HARDENING.md`](https://github.com/chainguard-actions/vale-cli-vale-action/blob/v3.0.0/HARDENING.md) |
+| v3.0.1 | [`v3.0.1`](https://github.com/chainguard-actions/vale-cli-vale-action/tree/v3.0.1) | [`c8d0903`](https://github.com/vale-cli/vale-action/commit/c8d0903ea2284a85b26b152d5527817dab41f796) | [`HARDENING.md`](https://github.com/chainguard-actions/vale-cli-vale-action/blob/v3.0.1/HARDENING.md) |
 
 ## Privacy
 
